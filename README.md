@@ -1,60 +1,24 @@
-<div align="center">
-  <img src="assets/profile-hero-v2.jpg" width="100%" alt="Timmy Zhou">
-  <br><br>
-  <p><strong>Practical tools for AI coding and macOS.</strong></p>
-  <p><samp>Built with AI. Shaped by everyday use.</samp></p>
-  <p>Currently at <strong><a href="https://converge.ai/">Converge AI</a></strong>, working on <strong><a href="https://combos.converge.ai/">Combos</a></strong>.</p>
-  <p><samp>
-    <a href="https://timmyagentic.si">Website</a> ·
-    <a href="https://quota-monitor.timmyagentic.si">Quota Monitor</a> ·
-    <a href="https://github.com/timmyagentic/cc-connect-next">cc-connect-next</a> ·
-    <a href="https://github.com/timmyagentic?tab=repositories">Projects</a> ·
-    <a href="mailto:contact@timmyagentic.si">Email</a>
-  </samp></p>
-</div>
+![Timmy ZHOU — AI agents and infrastructure](assets/timmy-zhou.svg)
 
-## Building
+At [Converge AI](https://converge.ai/), I work on game deployment and hosting for [Combos](https://combos.converge.ai/).
 
-I turn problems I run into every day into tools I can use. Codex and Claude Code help me build; I take the work from finding the problem through testing, shipping, and maintenance.
+I build tools that let me steer a coding agent from my phone, check my quota at a glance, and occasionally get a good meme in reply.
 
-### AI & Agents
+[Website](https://timmyagentic.si) · [Email](mailto:contact@timmyagentic.si)
 
-- [**Quota Monitor**](https://github.com/timmyagentic/quota-monitor) — Codex and Claude Code quotas, reset times, and usage trends in your Mac menu bar. Built with SwiftUI.<br>
-  [Website](https://quota-monitor.timmyagentic.si) · [Download](https://quota-monitor.timmyagentic.si/download)
-- [**cc-connect-next**](https://github.com/timmyagentic/cc-connect-next) — Drive local coding agents from chat, with Feishu/Lark streaming cards and mid-turn steering on supported backends. An independent successor to CC Connect.<br>
-  [Website](https://cc-connect-next.timmyagentic.si) · [Install](https://github.com/timmyagentic/cc-connect-next/blob/main/INSTALL.md) · [Feishu setup](https://github.com/timmyagentic/cc-connect-next/blob/main/docs/feishu.md)
-- [**Emomo**](https://github.com/timmyagentic/emomo) — Meme search for AI agents, with a CLI and reusable skills.<br>
-  [Website](https://emomo.timmyagentic.si) · [Repository](https://github.com/timmyagentic/emomo)
-- [**Awesome Agent App Features**](https://github.com/timmyagentic/awesome-agent-app-features) — Reusable feedback and safe update components for agent-powered apps, designed for coding agents to integrate into existing projects.<br>
-  [Integration guide](https://github.com/timmyagentic/awesome-agent-app-features/blob/main/docs/agent-integration.md) · [Releases](https://github.com/timmyagentic/awesome-agent-app-features/releases)
+## Selected projects
 
-### Devices & Productivity
+- [**Quota Monitor**](https://github.com/timmyagentic/quota-monitor) — Check Codex and Claude Code quotas in the Mac menu bar.
+- [**CC Connect Next**](https://github.com/timmyagentic/cc-connect-next) — Start and steer local Codex tasks from Feishu or Lark.
+- [**Emomo**](https://github.com/timmyagentic/emomo) — Give agents a CLI and a skill to find memes that fit the conversation.
+- [**OpenPostway**](https://github.com/timmyagentic/open-postway) — Collect mail from several accounts in one inbox and reply directly.
 
-- [**AgenticFan**](https://github.com/timmyagentic/agentic-fan) — Native macOS temperature monitoring and time-limited fan control for Apple silicon, with a menu bar app and a JSON CLI for agents.<br>
-  [Website](https://agenticfan.timmyagentic.si) · [Install](https://github.com/timmyagentic/agentic-fan/blob/codex/apple-silicon-dmg/INSTALL.md)
-- [**SMB Share**](https://github.com/timmyagentic/smb-share) — A lightweight Android share target that sends files directly to a Mac or SMB2/3 share over your local network, with no desktop companion or cloud relay.<br>
-  [Website](https://smb.timmyagentic.si) · [Download](https://github.com/timmyagentic/smb-share/releases/latest)
-- [**MMF Gesture Fix**](https://github.com/timmyagentic/mmf-gesture-fix) — A macOS 27 companion for supported Mac Mouse Fix versions that preserves continuous gestures and corrects conflicting horizontal release velocity.<br>
-  [Compatibility](https://github.com/timmyagentic/mmf-gesture-fix#compatibility) · [Download](https://github.com/timmyagentic/mmf-gesture-fix/releases/latest)
+## More tools
 
-### Networking
+- [**AgenticFan**](https://github.com/timmyagentic/agentic-fan) — Monitor temperatures and adjust fan speeds on Apple silicon Macs.
+- [**SMB Share**](https://github.com/timmyagentic/smb-share) — Send files directly to a Mac from Android’s share menu.
+- [**Route Monitor**](https://github.com/timmyagentic/route-monitor) — Trace connections and compare direct and proxy routes.
+- [**Clash Verge Monitor**](https://github.com/timmyagentic/clash-verge-monitor) — Track data usage by app and keep a local traffic history.
 
-- [**Route Monitor**](https://github.com/timmyagentic/route-monitor) — Local routing diagnostics for Mihomo and ShellCrash, with connection history, checks across direct and proxy paths, and opt-in routing corrections backed by evidence.<br>
-  [Website](https://route-monitor.timmyagentic.si) · [Download](https://github.com/timmyagentic/route-monitor/releases/latest)
-- [**Clash Verge Monitor**](https://github.com/timmyagentic/clash-verge-monitor) — Local traffic accounting for Clash Verge and Mihomo, with per-app usage, SQLite history, and read-only audits for agents.<br>
-  [Website](https://clash-verge-monitor.timmyagentic.si) · [Releases](https://github.com/timmyagentic/clash-verge-monitor/releases)
-
-## Earlier work
-
-[**MMF27 Dock Swipe Fix**](https://github.com/timmyagentic/mac-mouse-fix-macos-27-fix) · [**AI Coding Prompt**](https://github.com/timmyagentic/ai-coding-prompt) · [**CodexSpeed**](https://github.com/timmyagentic/codexspeed) · [**Typeless++**](https://github.com/timmyagentic/typeless-plusplus)
-
----
-
-Have feedback? Open an issue in the relevant project, or reach me by [email](mailto:contact@timmyagentic.si). English and Chinese welcome.
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/timmyagentic/timmyagentic/output/snake-dark.svg">
-    <img src="https://raw.githubusercontent.com/timmyagentic/timmyagentic/output/snake-light.svg" width="92%" alt="contribution snake">
-  </picture>
-</div>
+Also built [MMF Gesture Fix](https://github.com/timmyagentic/mmf-gesture-fix) · [Awesome&nbsp;Agent&nbsp;App&nbsp;Features](https://github.com/timmyagentic/awesome-agent-app-features)<br>
+Contributed to [a13n](https://github.com/converge-ai-labs/agent-foundation) · [Mika](https://github.com/wangzan101/Mika) · [CC Connect](https://github.com/chenhg5/cc-connect)
