@@ -1,4 +1,4 @@
-![Timmy ZHOU — AI agents and infrastructure](assets/timmy-zhou.svg)
+![Timmy ZHOU — Tools for the way I work.](assets/timmy-zhou.svg)
 
 At [Converge AI](https://converge.ai/), I work on game deployment and hosting for [Combos](https://combos.converge.ai/).
 
