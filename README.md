@@ -9,7 +9,7 @@
     <a href="https://quota-monitor.timmyagentic.si">Quota Monitor</a> ·
     <a href="https://github.com/timmyagentic/cc-connect-next">cc-connect-next</a> ·
     <a href="https://github.com/timmyagentic?tab=repositories">Projects</a> ·
-    <a href="mailto:tzhou125@connect.hkust-gz.edu.cn">Email</a>
+    <a href="mailto:contact@timmyagentic.si">Email</a>
   </samp></p>
 </div>
 
@@ -50,7 +50,7 @@ I turn problems I run into every day into tools I can use. Codex and Claude Code
 
 ---
 
-Have feedback? Open an issue in the relevant project, or reach me by [email](mailto:tzhou125@connect.hkust-gz.edu.cn). English and Chinese welcome.
+Have feedback? Open an issue in the relevant project, or reach me by [email](mailto:contact@timmyagentic.si). English and Chinese welcome.
 
 <div align="center">
   <picture>
