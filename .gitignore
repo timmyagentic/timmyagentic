@@ -7,3 +7,4 @@ variants/
 # Keep only the production profile artwork in the public repository.
 assets/*
 !assets/profile-hero-v2.jpg
+!assets/timmy-zhou.svg
